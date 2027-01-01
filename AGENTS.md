@@ -36,6 +36,7 @@ Qoder、Claude Code、Codex 的用户级入口均软链接到本文件，会话�
 | 12-collaboration.md | 多 AI 协作 | 通用 |
 | 13-session-isolation.md | 多会话协同与资源隔离 | 通用 |
 | 14-memory-writing.md | 持久记忆文件的写入前置、禁止事项、落点与容量 | 通用 |
+| 15-ledger-rotation.md | 台账与运行日志按日滚动分卷、闭合复算、治理回归补救 | 通用 |
 
 项目专属判据住各仓库 `.qoder/rules/`，不在上表登记。某项目有哪些专项文件、管什么范围，以该目录实际在册文件为准；全局档不为项目专项预留条目。
 
